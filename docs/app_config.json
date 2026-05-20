@@ -1,0 +1,61 @@
+{
+  "ads": {
+    "overrideTestMode": true,
+    "testMode": false,
+    "preferredBannerProvider": "admob",
+    "preferredInterstitialProvider": "admob",
+    "preferredRewardedProvider": "admob",
+    "interstitialCooldownSeconds": 60,
+    "rewardedRetryDelaySeconds": 5,
+    "adLoadRetryDelaySeconds": 10,
+    "rewardedInterstitialSuppressionSeconds": 10,
+    "android": {
+      "providers": [
+        {
+          "providerKey": "admob",
+          "appId": "ca-app-pub-9427669866758945~4002110113",
+          "bannerUnitId": "ca-app-pub-9427669866758945/5478843311",
+          "interstitialUnitId": "ca-app-pub-9427669866758945/3862509316",
+          "rewardedUnitId": "ca-app-pub-9427669866758945/8432309716"
+        },
+        {
+          "providerKey": "unityads",
+          "appId": "3196480",
+          "bannerPlacement": "Banner_Android_Bidding",
+          "interstitialPlacement": "Interstitial_Android_Bidding",
+          "rewardedPlacement": "Rewarded_Android_Bidding"
+        },
+        {
+          "providerKey": "debug",
+          "bannerUnitId": "debug-banner",
+          "interstitialUnitId": "debug-interstitial",
+          "rewardedUnitId": "debug-rewarded"
+        }
+      ]
+    },
+    "ios": {
+      "providers": [
+        {
+          "providerKey": "admob",
+          "appId": "ca-app-pub-9427669866758945~9909042914",
+          "bannerUnitId": "ca-app-pub-9427669866758945/2385776118",
+          "interstitialUnitId": "ca-app-pub-9427669866758945/3862509316",
+          "rewardedUnitId": "ca-app-pub-9427669866758945/5339242510"
+        },
+        {
+          "providerKey": "unityads",
+          "appId": "3196481",
+          "bannerPlacement": "Banner_iOS_Bidding",
+          "interstitialPlacement": "Interstitial_iOS_Bidding",
+          "rewardedPlacement": "Rewarded_iOS_Bidding"
+        },
+        {
+          "providerKey": "debug",
+          "bannerUnitId": "debug-banner",
+          "interstitialUnitId": "debug-interstitial",
+          "rewardedUnitId": "debug-rewarded"
+        }
+      ]
+    }
+  }
+}

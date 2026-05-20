@@ -1,0 +1,81 @@
+{
+  "games": [
+    {
+      "name": "游侠世界-雷霆长空",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/RogueKnight.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/RogueKnight.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/RogueKnight.png",
+      "iosUrl": "https://apps.apple.com/app/id1610849691",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.lqlfreegames.grandtheftworldsCN",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.lqlfreegames.grandtheftworldsCN",
+      "iosId": "1610849691",
+      "androidId": "com.lqlfreegames.grandtheftworldsCN"
+    },
+    {
+      "name": "游侠荣耀",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/GreatKnights.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/GreatKnights.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/GreatKnights.png",
+      "iosUrl": "https://apps.apple.com/app/id1166568154",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.lqlfreegames.ironcityios",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.lqlfreegames.ironcityios",
+      "iosId": "1166568154",
+      "androidId": "com.lqlfreegames.ironcityios"
+    },
+    {
+      "name": "未来战争大师",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/FutureWar.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/FutureWar.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/FutureWar.png",
+      "iosUrl": "https://apps.apple.com/app/id1196165287",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.futurewarmaster.superfreegame",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.futurewarmaster.superfreegame",
+      "iosId": "1196165287",
+      "androidId": "com.futurewarmaster.superfreegame"
+    },
+    {
+      "name": "我的像素世界",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/ZombieWorld.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/ZombieWorld.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/ZombieWorld.png",
+      "iosUrl": "https://apps.apple.com/app/id1175727748",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.firstgames.myzworldios",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.firstgames.myzworldios",
+      "iosId": "1175727748",
+      "androidId": "com.firstgames.myzworldios"
+    },
+    {
+      "name": "雷霆空战世界",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/Thunder.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/Thunder.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/Thunder.png",
+      "iosUrl": "https://apps.apple.com/app/id1170506701",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.lqlfreegames.planefighterworld",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.lqlfreegames.planefighterworld",
+      "iosId": "1170506701",
+      "androidId": "com.lqlfreegames.planefighterworld"
+    },
+    {
+      "name": "悟空的冒险世界",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/WuKong.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/WuKong.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/WuKong.png",
+      "iosUrl": "https://apps.apple.com/app/id1205067522",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.wkadventgame.freeadhq",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.wkadventgame.freeadhq",
+      "iosId": "1205067522",
+      "androidId": "com.wkadventgame.freeadhq"
+    },
+    {
+      "name": "我的登山自行车",
+      "iconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/bike.png",
+      "iosIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/bike.png",
+      "androidIconUrl": "https://gxhdky2345.github.io/myxiadaoforadmob-remote-config/cross_promo/icons/bike.png",
+      "iosUrl": "https://apps.apple.com/app/id1172717481",
+      "androidUrl": "https://play.google.com/store/apps/details?id=com.tidgames.mymountbikes",
+      "fallbackUrl": "https://play.google.com/store/apps/details?id=com.tidgames.mymountbikes",
+      "iosId": "1172717481",
+      "androidId": "com.tidgames.mymountbikes"
+    }
+  ]
+}
