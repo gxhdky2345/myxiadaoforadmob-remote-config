@@ -2,9 +2,9 @@
   "ads": {
     "overrideTestMode": true,
     "testMode": false,
-    "preferredBannerProvider": "admob",
-    "preferredInterstitialProvider": "admob",
-    "preferredRewardedProvider": "admob",
+    "preferredBannerProvider": "unityads",
+    "preferredInterstitialProvider": "unityads",
+    "preferredRewardedProvider": "unityads",
     "interstitialCooldownSeconds": 60,
     "rewardedRetryDelaySeconds": 5,
     "adLoadRetryDelaySeconds": 10,
